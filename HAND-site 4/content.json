@@ -1,0 +1,457 @@
+{
+  "site": {
+    "email": "hello@hand.agency",
+    "phoneDisplay": "+1 (000) 000-0000",
+    "phoneHref": "+10000000000",
+    "footerBlurb": "A web design & development studio. We build websites worth keeping — and look after them for as long as you like.",
+    "footerTagline": "Handcrafted. Hands-on. In good hands."
+  },
+  "shared": {
+    "commitmentsEyebrow": "The HAND Commitments",
+    "commitmentsHeadline": "Four promises. In writing. Every engagement.",
+    "commitments": [
+      {
+        "title": "Launch-date guarantee",
+        "desc": "We commit to a date and we hit it. If we're late, you don't pay the final installment until we're done."
+      },
+      {
+        "title": "You own everything",
+        "desc": "Code, content, design files, accounts. All of it, in your name, from day one."
+      },
+      {
+        "title": "24-hour response",
+        "desc": "Every message answered by a human within one business day. Usually much faster."
+      },
+      {
+        "title": "No lock-in. Ever.",
+        "desc": "Leave whenever you like — we'll even help you move. Clients stay because they want to."
+      }
+    ]
+  },
+  "home": {
+    "heroHeadline": "Your digital presence, handled.",
+    "heroLede": "HAND is a web design & development studio. We craft fast, beautiful websites — built as a one-off project, or looked after for the long run. Your call.",
+    "heroPrimaryBtn": "Book a Discovery Call",
+    "heroSecondaryBtn": "Get a Free Website Audit",
+    "clientMarks": [
+      "Web Design",
+      "Web Development",
+      "E-commerce",
+      "Hosting & Care",
+      "Second Scoop",
+      "Websites worth keeping"
+    ],
+    "problemEyebrow": "The problem",
+    "problemHeadline": "Your website was finished two years ago.\nThe internet wasn't.",
+    "problemItems": [
+      "It looks fine — until a prospect compares it to your competitor's. Then \"fine\" costs you the deal.",
+      "It gets visitors, but the phone isn't ringing. Traffic without leads is decoration.",
+      "Nobody owns it. Updates pile up, plugins age, and the one person who \"knows the website\" left last spring."
+    ],
+    "statementEyebrow": "A different model",
+    "statement": "We do one thing, properly: design and build websites worth keeping. Hire us for a single build, or hand us the keys and we'll look after it for as long as you'll have us. Both are fine. Launch isn't goodbye unless you want it to be.",
+    "contrastThemTitle": "The typical agency",
+    "contrastThemFlow": "Pitch → Build → Launch → Invoice → Goodbye",
+    "contrastUsTitle": "The HAND way",
+    "contrastUsFlow": "Design → Build → Launch → (then care, for as long as you like)",
+    "servicesEyebrow": "What we do",
+    "servicesHeadline": "We design, build, and look after websites.",
+    "serviceCards": [
+      {
+        "title": "Web Design",
+        "desc": "UI, UX, and brand-aligned visual design mapped to how your visitors actually decide — prototyped, reviewed, and built to convert, never just to look expensive."
+      },
+      {
+        "title": "Web Development",
+        "desc": "Custom front-end builds, e-commerce, and a CMS you can run yourself. Fast, accessible, responsive — engineered to load in a heartbeat on every device."
+      },
+      {
+        "title": "Care & Hosting",
+        "desc": "Optional and ongoing: managed hosting, security, backups, updates, and steady improvements. Hand us the keys and stop thinking about your website."
+      }
+    ],
+    "caseEyebrow": "Featured work — Second Scoop",
+    "caseHeadline": "A storefront as fun as the product.",
+    "caseBody": "Second Scoop sells ready-to-eat cookie dough across two regional markets. We built a fast, mobile-first storefront — regional drops, pre-orders, and an invite-only Vault — that the team runs themselves.",
+    "caseBigStat": "4.9★",
+    "caseBigStatLabel": "average rating · 800+ reviews",
+    "caseQuote": "Now a launch is a content update, not a dev project.",
+    "caseQuoteAuthor": "Second Scoop",
+    "mockupEyebrow": "Care & improvements",
+    "mockupHeadline": "Looked after, every month.",
+    "mockupLede": "Choose the ongoing option and a plain-English report lands in your inbox each month: what changed, what we improved, and what's next. No dashboards to decode — just proof your site is in good hands and getting better, not older.",
+    "mockupPrimaryImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop",
+    "mockupSecondaryImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop",
+    "processEyebrow": "The HAND Method",
+    "processHeadline": "A system, not a scramble.",
+    "processSteps": [
+      {
+        "title": "Discovery",
+        "desc": "We begin with questions, not quotes. A 30-minute call and an honest audit of where you stand."
+      },
+      {
+        "title": "Planning",
+        "desc": "Scope, sitemap, and wireframes. You'll know the timeline and investment before we begin."
+      },
+      {
+        "title": "Design",
+        "desc": "Three structured reviews. You're consulted, not buried in revisions."
+      },
+      {
+        "title": "Development",
+        "desc": "Built to measurable standards — speed, accessibility, search-ready foundations. No surprises."
+      },
+      {
+        "title": "Launch",
+        "desc": "Zero-downtime cutover on the date we promised. Guaranteed."
+      },
+      {
+        "title": "Care",
+        "desc": "Hosting, security, backups, updates. You stop thinking about your website."
+      },
+      {
+        "title": "Improve",
+        "desc": "Ongoing tweaks and new pages under your care plan, so the site keeps pace with your business."
+      }
+    ],
+    "processReassure": "From first call to launch in about two to three weeks.",
+    "testimonials": [
+      {
+        "quote": "Three years in, they still treat our site like it launched yesterday. Something breaks, it's fixed before I've finished my coffee.",
+        "initials": "MK",
+        "name": "Maria Kovac",
+        "role": "Owner, Olive & Ash Hospitality"
+      },
+      {
+        "quote": "They asked about our margins before they asked about our colors. That told me everything about how this would go.",
+        "initials": "JN",
+        "name": "James Ngata",
+        "role": "GM, Meridian Manufacturing"
+      },
+      {
+        "quote": "The phone rings now. That's the whole review. The phone rings now.",
+        "initials": "RD",
+        "name": "Ray Donnelly",
+        "role": "Founder, Northpoint HVAC"
+      }
+    ],
+    "whoEyebrow": "Who we work with",
+    "whoHeadline": "For businesses that treat their website as an asset, not an expense.",
+    "industries": [
+      "Professional Services",
+      "Home Services & Trades",
+      "Healthcare & Clinics",
+      "Hospitality & Restaurants",
+      "B2B & Manufacturing"
+    ],
+    "finalEyebrow": "Next step",
+    "finalHeadline": "Let's look at your website together.",
+    "finalLede": "Book a 30-minute discovery call — you'll leave with honest advice, whether or not we work together. Prefer to start smaller? Request a free audit and we'll send you a recorded review of your current site within 48 hours."
+  },
+  "services": {
+    "heroEyebrow": "Services",
+    "heroHeadline": "Two ways to work. One web studio.",
+    "heroLede": "Most businesses juggle a separate designer, developer, and host — and nobody owns the result. HAND is all three in one team. Hire us to design and build, to look after what you've got, or both.",
+    "sections": [
+      {
+        "eyebrow": "01 — Web Design",
+        "headline": "Design that earns the click.",
+        "lede": "Looks are the easy part. We design around how your visitors actually decide — layout, hierarchy, words, and motion working together so the next step is always obvious.",
+        "deliverables": [
+          "UX and user-flow mapping",
+          "Custom UI design — no templates",
+          "Brand-aligned visual direction",
+          "Interactive prototype, reviewed with you",
+          "Motion and interaction design"
+        ],
+        "meaning": "A site that feels considered in the first three seconds — and quietly guides every visitor toward becoming a customer."
+      },
+      {
+        "eyebrow": "02 — Web Development",
+        "headline": "Built by hand. Fast by default.",
+        "lede": "Your website is your hardest-working salesperson — ours never call in sick. Clean, custom front-end code, e-commerce when you need it, and a CMS you can actually run yourself.",
+        "deliverables": [
+          "Custom front-end build — no page-builder bloat",
+          "E-commerce and booking flows",
+          "A CMS you can actually use",
+          "Accessibility and performance standards",
+          "Managed, zero-downtime launch"
+        ],
+        "meaning": "A premium site that loads in a heartbeat on every device, ships on solid search-ready foundations, and is yours to own — backed by our launch-date guarantee."
+      },
+      {
+        "eyebrow": "03 — Care & Hosting",
+        "headline": "Your site, fast, secure, and never your problem.",
+        "lede": "This part is optional — but it's why most clients stay. Hand us the keys and your site stays an asset instead of quietly decaying into a liability.",
+        "deliverables": [
+          "Managed hosting with daily backups",
+          "Security monitoring and updates",
+          "Monthly content-change hours",
+          "24-hour response SLA",
+          "Monthly health report and improvements"
+        ],
+        "meaning": "Peace of mind. You stop thinking about your website entirely — which is exactly how it should be."
+      }
+    ],
+    "ctaHeadline": "Not sure where to start?",
+    "ctaLede": "That's what the discovery call is for. Thirty minutes, honest advice, no pressure."
+  },
+  "work": {
+    "heroEyebrow": "Work",
+    "heroHeadline": "Not a gallery. A track record.",
+    "heroLede": "Pretty screenshots don't pay your invoices. These are the stories of what changed for the businesses behind the websites — including what happened a year after launch.",
+    "cases": [
+      {
+        "client": "Second Scoop",
+        "industry": "D2C Food & Beverage",
+        "services": "Design · Development · E-commerce",
+        "summary": "Ready-to-eat cookie dough across two regional markets. We built a fast, mobile-first storefront with region-aware catalogues, limited drops, pre-orders, and an invite-only Vault.",
+        "url": "https://second-scoop.com",
+        "stats": [
+          { "num": "4.9★", "label": "800+ reviews" },
+          { "num": "2", "label": "storefronts, one codebase" },
+          { "num": "100%", "label": "drop-ready release flow" }
+        ]
+      }
+    ],
+    "ctaHeadline": "Want results like these?",
+    "ctaLede": "Every one of these projects started with a 30-minute conversation."
+  },
+  "approach": {
+    "heroEyebrow": "The HAND Method",
+    "heroHeadline": "A named process. Because vague promises aren't a plan.",
+    "heroLede": "You've probably heard \"we have a proven process\" before. Here is ours, stage by stage — what happens, what you get, and exactly how much of your time it takes.",
+    "orbitalEyebrow": "The Method, at a glance",
+    "orbitalHeadline": "Seven stages. One orbit.",
+    "orbitalLede": "Tap any stage to see what happens there — and how little of your time it takes.",
+    "steps": [
+      {
+        "title": "Discovery — day 1",
+        "phase": "Pre-launch",
+        "time": "Your time: 30 minutes.",
+        "desc": "We begin with questions, not quotes. A 30-minute call, an honest audit of your current presence, and a mutual fit decision. If we're not the right partner, we'll say so and point you somewhere better."
+      },
+      {
+        "title": "Planning — days 2–3",
+        "phase": "Pre-launch",
+        "time": "Your time: 90 minutes.",
+        "desc": "A working session to lock scope: sitemap, page structure, wireframes, and the technical plan. You'll know the full timeline and investment before anything is built."
+      },
+      {
+        "title": "Design — week 1",
+        "phase": "Pre-launch",
+        "time": "Your time: 3 × 30 minutes.",
+        "desc": "Design direction, then the full design — reviewed at three fixed checkpoints. You're consulted at the moments that matter, not buried in revision rounds."
+      },
+      {
+        "title": "Development — week 2",
+        "phase": "Pre-launch",
+        "time": "Your time: none required.",
+        "desc": "We build to measurable standards: fast load times, accessibility, search-ready foundations, and a CMS you can actually use. You'll see progress on a staging link the whole way."
+      },
+      {
+        "title": "Launch — week 2–3",
+        "phase": "Launch",
+        "time": "Your time: a 45-minute handover.",
+        "desc": "Managed migration, zero-downtime cutover, training for your team, and our launch-date guarantee: we commit to a date and we hit it."
+      },
+      {
+        "title": "Care — ongoing",
+        "phase": "Ongoing",
+        "time": "Your time: send an email when you want something changed.",
+        "desc": "Hosting, security, backups, updates, and monthly content hours under a 24-hour response SLA. Launch is day one, not goodbye."
+      },
+      {
+        "title": "Improvements — ongoing",
+        "phase": "Ongoing",
+        "time": "Your time: tell us when something changes.",
+        "desc": "Small improvements as your business changes — new pages, tweaks, and refinements under your care plan, so the site keeps pace instead of going stale."
+      }
+    ],
+    "reassure": "From first call to launch in about two to three weeks. We do the work — that's what you're paying for.",
+    "fitHeadline": "Who we're for — and who we're not.",
+    "fitItems": [
+      "Established businesses that depend on their digital presence for leads, sales, or credibility",
+      "Owners who want one accountable partner, not a vendor list",
+      "Teams that value reliability over novelty and think in years, not launches"
+    ],
+    "notFitItems": [
+      "If price is the only criterion, a template marketplace will serve you better — genuinely",
+      "If you want a site launched and never touched again, our model isn't built for that",
+      "If you'd rather direct every pixel than delegate the outcome, we'll frustrate each other"
+    ]
+  },
+  "about": {
+    "heroHeadline": "Websites are projects to everyone else. To us, they're a responsibility.",
+    "whyEyebrow": "Why HAND exists",
+    "whyHeadline": "Too many good businesses are held back by bad websites.",
+    "whyLede": "HAND started with a pattern we kept seeing: excellent businesses — skilled, trusted, busy — represented online by something that undersold everything they'd built. Not because they didn't care, but because nobody had ever taken real ownership of their presence.",
+    "whyPara2": "The agency would launch and leave. The freelancer would drift away. The \"website person\" would change jobs. And the site would quietly decay while the business it represented kept getting better.",
+    "whyPara3": "So we built the studio we kept wishing existed: one team that designs and builds your website — then, if you want, looks after it for good. Handcrafted work, hands-on care — your site in good hands. That's the name, and that's the whole idea.",
+    "values": [
+      {
+        "title": "Partnership, not projects",
+        "desc": "We measure success in years, not launches. 94% of our clients are still with us after year one."
+      },
+      {
+        "title": "Proof over promises",
+        "desc": "We'd rather show you numbers than adjectives. Every claim on this site has a case study behind it."
+      },
+      {
+        "title": "Craft and care",
+        "desc": "Handmade quality, obsessively maintained. The details you don't notice are the ones we sweat most."
+      },
+      {
+        "title": "Plain talk",
+        "desc": "No jargon, no buzzwords, no surprises. If we wouldn't say it across a kitchen table, we don't say it."
+      },
+      {
+        "title": "Honest fit",
+        "desc": "We say no to work we're wrong for, and we'll tell you when a cheaper option genuinely serves you better."
+      },
+      {
+        "title": "One hand to shake",
+        "desc": "Design, build, and aftercare — one team, one phone number, one party accountable for the result."
+      }
+    ],
+    "team": [
+      {
+        "initials": "FN",
+        "name": "Founder Name",
+        "role": "Founder & Web Lead.",
+        "bio": "A decade of building websites that pay for themselves. Believes the best design decision is usually a business decision."
+      },
+      {
+        "initials": "DL",
+        "name": "Design Lead",
+        "role": "Design Lead.",
+        "bio": "Premium through restraint. Sweats typography so your customers don't have to think about it."
+      },
+      {
+        "initials": "TL",
+        "name": "Technical Lead",
+        "role": "Technical Lead.",
+        "bio": "The reason our sites load in a heartbeat and our uptime stat is boring. Boring is the goal."
+      }
+    ],
+    "stats": [
+      {
+        "num": "2018",
+        "label": "partnering with businesses since"
+      },
+      {
+        "num": "60+",
+        "label": "launches delivered"
+      },
+      {
+        "num": "94%",
+        "label": "of clients stay past year one"
+      },
+      {
+        "num": "99.98%",
+        "label": "uptime across our care plans"
+      }
+    ],
+    "ctaHeadline": "The best way to know us is a conversation.",
+    "ctaLede": "Thirty minutes. Honest advice. No pressure, no pitch deck."
+  },
+  "audit": {
+    "heroEyebrow": "Free Website Audit",
+    "heroHeadline": "Find out what your website is costing you.",
+    "heroLede": "Send us your URL. Within 48 hours, you'll get a personally recorded video review of your site — what's working, what's leaking leads, and what we'd fix first. Not a generated report. A real person, looking at your real site.",
+    "coversHeadline": "What your audit covers",
+    "covers": [
+      {
+        "title": "First impression",
+        "desc": "what a prospect sees, feels, and concludes in the first five seconds"
+      },
+      {
+        "title": "Conversion path",
+        "desc": "how easy it is to become a lead, and where visitors fall out"
+      },
+      {
+        "title": "Speed & mobile",
+        "desc": "load times and the experience on the device most of your visitors use"
+      },
+      {
+        "title": "Search visibility",
+        "desc": "whether the people looking for what you do can find you"
+      },
+      {
+        "title": "The first three fixes",
+        "desc": "what we'd prioritize, whether you hire us or not"
+      }
+    ],
+    "noObligation": "No obligation. No follow-up call unless you ask for one. The audit is yours to keep — and to act on with anyone.",
+    "quotes": [
+      {
+        "quote": "The audit alone was worth more than the last proposal I paid for. They showed me exactly where calls were being lost.",
+        "initials": "SC",
+        "name": "Dr. Sarah Clarke",
+        "role": "Clarke Dental"
+      },
+      {
+        "quote": "Ten minutes of video, three problems I'd never noticed, zero sales pressure. We hired them a month later.",
+        "initials": "JN",
+        "name": "James Ngata",
+        "role": "Meridian Manufacturing"
+      },
+      {
+        "quote": "I sent the audit to my business partner with the subject line \"told you so.\"",
+        "initials": "RD",
+        "name": "Ray Donnelly",
+        "role": "Northpoint HVAC"
+      }
+    ]
+  },
+  "contact": {
+    "heroEyebrow": "Contact",
+    "heroHeadline": "Let's talk about your presence.",
+    "heroLede": "A 30-minute discovery call: we'll look at where you are, where you want to be, and give you honest advice — whether or not we end up working together.",
+    "asideQuote": {
+      "quote": "The discovery call felt like talking to a sharp friend who happens to build websites. No pitch, just useful questions.",
+      "initials": "MK",
+      "name": "Maria Kovac",
+      "role": "Olive & Ash"
+    }
+  },
+  "faq": {
+    "heroHeadline": "Honest answers to fair questions.",
+    "items": [
+      {
+        "q": "How much does a website cost?",
+        "a": "Most HAND projects land between $10,000 and $50,000 depending on scope, with Care Plans from a few hundred dollars per month for ongoing hosting and upkeep. We publish ranges because \"it depends — book a call\" wastes your time. If your budget is under $10k, a template-based option may genuinely serve you better, and we'll tell you so on the discovery call."
+      },
+      {
+        "q": "Will I be locked in to you?",
+        "a": "No — and this is in writing in every contract. You own everything: code, content, design files, domains, and accounts, all in your name from day one. If you ever leave, we'll help you migrate. Clients stay because they want to; 94% are still with us after year one."
+      },
+      {
+        "q": "What happens after launch?",
+        "a": "Launch is day one, not goodbye. Every project moves into a Care Plan — hosting, security, backups, updates, and monthly content hours under a 24-hour response SLA. Most clients stay on a Care Plan so the site keeps getting small improvements instead of going stale."
+      },
+      {
+        "q": "How long does a project take?",
+        "a": "Most sites launch in about two to three weeks from the planning kickoff. You'll have the exact date before we start — and our launch-date guarantee means that if we miss it, you don't pay the final installment until we're done."
+      },
+      {
+        "q": "How much of my time will this take?",
+        "a": "A few short sessions on your side — a discovery call, a planning session, a couple of design reviews, and a handover — across the two-to-three-week build. We structured it so you delegate the outcome instead of managing the project."
+      },
+      {
+        "q": "We already have a website. Do we have to start over?",
+        "a": "Not necessarily. The free audit will tell you honestly whether your current site is worth improving or genuinely holding you back. Sometimes the right answer is a focused round of fixes plus a Care Plan — and when it is, that's what we'll recommend."
+      },
+      {
+        "q": "What makes HAND different from other agencies?",
+        "a": "The model. Most agencies are built around projects: pitch, build, launch, goodbye. HAND is built around partnership: the majority of our work is the ongoing care of sites we've designed and built. That changes the incentives — we build things we'll have to maintain, and our best marketing is your year-two results."
+      },
+      {
+        "q": "Do you work with businesses in any industry?",
+        "a": "We focus where we're strongest: professional services, home services and trades, healthcare, hospitality, and B2B manufacturing. If you're outside those, the discovery call will sort out fit quickly — and if we're wrong for you, we'll point you toward someone better suited."
+      }
+    ],
+    "ctaHeadline": "Still have questions? Ask us live.",
+    "ctaLede": "Thirty minutes, honest answers, zero pressure."
+  }
+}
